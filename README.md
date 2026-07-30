@@ -1,2 +1,2 @@
-# Projects
-this repo is to demonstrate my projects and their working mechanisms
+# Potholes-Detection
+highly accurate potholes detection for road monitoring and maintaining, reducing extra cost
